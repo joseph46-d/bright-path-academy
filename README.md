@@ -131,11 +131,12 @@ The website was tested using Google Lighthouse in Chrome Incognito mode. Both te
 
 The following results were recorded:
 
-    Category    Netlify (Deployed)  Localhost 
-Performance             57              89
-Accessibility           96              96
-Best Practices          100             100
-SEO                     100             100
+|   Category   | Netlify (Deployed) | Localhost |
+|--------------|--------------------|-----------|
+Performance    |        57          |   89      |
+Accessibility  |        96          |   96      |
+Best Practices |        100         |   100     |
+SEO            |        100         |   100     |
 
 The Netlify deployment received a Performance score of 57, while the locally hosted website received a score of 89. Both versions received identical scores for Accessibility, Best Practices, and SEO.
 
